@@ -1,0 +1,11 @@
+[
+	{
+	  "modid": "craftink",
+	  "name": "crafti.ink",
+	  "description": "Bridges in-game data to crafti.ink editor.",
+	  "version": "${version}",
+	  "mcversion": "${mcversion}",
+	  "url": "https://crafti.ink/",
+	  "authorList": ["Gatien"]
+	}
+]
